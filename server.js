@@ -424,7 +424,7 @@ async function montarDadosPlanilha(periodo, dataRef) {
         diasEscala: m.diasEsc.size,
         diasSet: Array.from(m.diasEsc)
       };
-    });
+    }).filter((m) => m.total > 0);
 
     return {
       titulo: `CONTROLE SEMANAL (${fmtBR(inicioSemana)} a ${fmtBR(fimSemana)}) – UPA PARQUE DOS FERREIRA`,
